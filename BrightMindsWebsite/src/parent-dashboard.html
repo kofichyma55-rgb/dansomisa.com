@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parent Dashboard - Bright Minds Learning Hub</title>
+    <style>
+        body {
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          background-color: #f0f6ff;
+          margin: 0;
+          padding: 0;
+          color: #002855;
+        }
+
+        header {
+          background-color: #002855;
+          color: white;
+          text-align: center;
+          padding: 20px 0;
+        }
+
+        .container {
+          max-width: 900px;
+          margin: 30px auto;
+          background: white;
+          border-radius: 10px;
+          box-shadow: 0 0 15px rgba(0,0,0,0.1);
+          padding: 20px;
+        }
+
+        h2 {
+          text-align: center;
+          color: #002855;
+        }
+
+        table {
+          width: 100%;
+          border-collapse: collapse;
+          margin-top: 20px;
+        }
+
+        th, td {
+          padding: 12px;
+          border: 1px solid #ddd;
+          text-align: center;
+        }
+
+        th {
+          background-color: #002855;
+          color: white;
+        }
+
+        tr:nth-child(even) {
+          background-color: #f9f9f9;
+        }
+
+        .logout-btn {
+          display: inline-block;
+          background-color: #002855;
+          color: white;
+          padding: 10px 20px;
+          text-decoration: none;
+          border-radius: 5px;
+          margin-top: 20px;
+        }
+
+        .logout-btn:hover {
+          background-color: #0056b3;
+        }
+
+        @media (max-width: 600px) {
+          table, th, td {
+            font-size: 14px;
+          }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Welcome, Mr. Kwaku Danso Misa and Mrs. Juanita Essuah Mensah</h1>
+    <p>Bright Minds Learning Hub - The Danso Misa’s</p>
+</header>
+
+<div class="container">
+    <h2>Your Child's Academic Performance</h2>
+
+    <table>
+        <tr>
+            <th>Student Name</th>
+            <th>Subject</th>
+            <th>Grade</th>
+            <th>Remarks</th>
+        </tr>
+        <tr>
+            <td>Barima Abeam Danso Misa </td>
+            <td>Mathematics</td>
+            <td>A</td>
+            <td>Excellent work!</td>
+        </tr>
+        <tr>
+            <td>Kwaku Tweneboa Danso Misa </td>
+            <td>Science</td>
+            <td>A+</td>
+            <td>Excellent</td>
+        </tr>
+        <tr>
+            <td>Nana Abena Sapomaa Danso Misa </td>
+            <td>English</td>
+            <td>A</td>
+            <td>Keep it up!</td>
+        </tr>
+    </table>
+
+    <div style="text-align: center;">
+        <a href="parent-login.html" class="logout-btn">Logout</a>
+    </div>
+</div>
+
+</body>
+</html>
